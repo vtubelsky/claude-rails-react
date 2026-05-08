@@ -1,0 +1,9 @@
+# Local environment — never commit real secrets
+.env
+
+# Local Claude Code configuration
+.claude/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
